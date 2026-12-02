@@ -29,7 +29,7 @@ Last updated: 12/02/26. For the most up-to-date information please see [Google S
 <h2 data-magellan-destination="Preprints">Submitted</h2>
 <a name="Preprints"></a>
 
-{% include publication number="5" authors="S. Jeon<sup>†</sup>, H. Zhang<sup>†</sup>, N. Ahn, A. Senlik, Y. Shim, Z. Wang, J. Baek, P. Bairagya, P.S. Fernando, J.S. Neu, D. Tran, K. Christina, A.M. Österholm, S.A. Jenekhe, I. McCulloch, J.R. Reynolds, W. You, N.E. Jackson<sup>*</sup> and Y. Diao<sup>*</sup>" title="Predictive and Interpretable Data-Driven Framework for Deciphering Chiral Emergence of Conjugated Polymers" journal="Nat. Commun."%}
+{% include publication number="5" authors="S. Jeon<sup>†</sup>, H. Zhang<sup>†</sup>, N. Ahn, A. Senlik, Y. Shim, Z. Wang, J. Baek, P. Bairagya, P.S. Fernando, J.S. Neu, D. Tran, K. Christina, A.M. Österholm, S.A. Jenekhe, I. McCulloch, J.R. Reynolds, W. You, N.E. Jackson<sup>*</sup> and Y. Diao<sup>*</sup>" title="Predictive and Interpretable Data-Driven Framework for Deciphering Chiral Emergence of Conjugated Polymers"%}
 
 {% include publication number="4" authors="H. Zhang and N. E. Jackson" title="Molecular Controls of Doping-Induced Chain Stiffness in Conjugated Polymers" doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012340/v1"%}
 
