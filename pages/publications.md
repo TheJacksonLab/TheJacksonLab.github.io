@@ -21,13 +21,15 @@ header:
     <li data-magellan-arrival="Older"><a href="#Older">Prior to UIUC</a></li>
   </ul>
 </div>
-Last updated: 12/02/26. For the most up-to-date information please see [Google Scholar Profile](https://scholar.google.com/citations?user=xFw-Ab0AAAAJ&hl=en) or [ORCID](https://orcid.org/0000-0002-1470-1903).
+Last updated: 12/04/26. For the most up-to-date information please see [Google Scholar Profile](https://scholar.google.com/citations?user=xFw-Ab0AAAAJ&hl=en) or [ORCID](https://orcid.org/0000-0002-1470-1903).
 
 <sup>*</sup> denotes corresponding author, <sup>†</sup> denotes equal contributions.
 
 
 <h2 data-magellan-destination="Preprints">Submitted</h2>
 <a name="Preprints"></a>
+
+{% include publication number="6" authors="A. DeBernardo and N. E. Jackson" title="Electronically Coarse-Grained Unitary Propagation with Learned Effective Hamiltonians" doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013318/v1"%}
 
 {% include publication number="5" authors="S. Jeon<sup>†</sup>, H. Zhang<sup>†</sup>, N. Ahn, A. Senlik, Y. Shim, Z. Wang, J. Baek, P. Bairagya, P.S. Fernando, J.S. Neu, D. Tran, K. Christina, A.M. Österholm, S.A. Jenekhe, I. McCulloch, J.R. Reynolds, W. You, N.E. Jackson<sup>*</sup> and Y. Diao<sup>*</sup>" title="Predictive and Interpretable Data-Driven Framework for Deciphering Chiral Emergence of Conjugated Polymers"%}
 
