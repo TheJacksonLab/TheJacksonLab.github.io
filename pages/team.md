@@ -308,6 +308,22 @@ header:
       </td>
     </tr>
   </table>
+
+  <!-- Mini-table for Colm -->
+  <table class="team-mini-table">
+    <tr>
+      <td class="picture-cell">
+        {% include team_member_grid
+            member_name="Colm"
+            full_name="Colm Burke"
+            bio="Ph.D. Chemistry - University of Liverpool<br>MChem Chemistry - University of Liverpool"
+            role="Postdoctoral Associate"
+            image="/assets/img/team/colm.jpg"
+        %}
+      </td>
+      <td class="picture-cell"></td>
+    </tr>
+  </table>
 </div>
 
 <hr>
