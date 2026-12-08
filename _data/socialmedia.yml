@@ -62,6 +62,13 @@
     class: fa-solid fa-graduation-cap
     title: "Google Scholar"
 
+- member_name: Colm
+  social:
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=tIV521cAAAAJ&hl=en
+    class: fa-solid fa-graduation-cap
+    title: "Google Scholar"
+
 - member_name: Seonghwan
   social:
   - name: GitHub
