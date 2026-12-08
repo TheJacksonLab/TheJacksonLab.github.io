@@ -254,7 +254,7 @@ header:
 {% endif %}
 
 <div class="team-mini-tables-container postdocs-grid">
-  <!-- Mini-table for first 2 postdocs -->
+  <!-- Mini-table for Katie and Jose -->
   <table class="team-mini-table">
     <tr>
       <td class="picture-cell">
@@ -270,23 +270,6 @@ header:
       </td>
       <td class="picture-cell">
         {% include team_member_grid
-            member_name="Vishnu"
-            full_name="Vishnu Raghuraman"
-            bio="Ph.D. Physics - Carnegie Mellon University<br>B.Tech Engineering Physics - IIT Delhi"
-            email="vishnura@illinois.edu"
-            pronouns="he/him"
-            role="Postdoctoral Associate"
-            image="/assets/img/team/vishnu.jpg"
-        %}
-      </td>
-    </tr>
-  </table>
-  
-  <!-- Mini-table for Jose and Hang -->
-  <table class="team-mini-table">
-    <tr>
-      <td class="picture-cell">
-        {% include team_member_grid
             member_name="Jose"
             full_name="Jose<br>Rebolledo-Oyarce"
             bio="Ph.D. Chemical Engineering - University of Notre Dame<br>B.S. and M.S. Chemical Engineering - Pontificia Universidad Católica de Chile"
@@ -295,6 +278,12 @@ header:
             image="/assets/img/team/jose.jpg"
         %}
       </td>
+    </tr>
+  </table>
+
+  <!-- Mini-table for Hang and Colm -->
+  <table class="team-mini-table">
+    <tr>
       <td class="picture-cell">
         {% include team_member_grid
             member_name="Hang"
@@ -306,12 +295,6 @@ header:
             image="/assets/img/team/hang.jpg"
         %}
       </td>
-    </tr>
-  </table>
-
-  <!-- Mini-table for Colm -->
-  <table class="team-mini-table">
-    <tr>
       <td class="picture-cell">
         {% include team_member_grid
             member_name="Colm"
@@ -321,7 +304,6 @@ header:
             image="/assets/img/team/colm.jpg"
         %}
       </td>
-      <td class="picture-cell"></td>
     </tr>
   </table>
 </div>
@@ -771,6 +753,11 @@ header:
 <h3>Postdocs</h3>
 <div class="alumni-table-wrapper">
   <table class="alumni-table">
+    <tr>
+      <td>Vishnu Raghuraman</td>
+      <td>PD 2024-2026</td>
+      <td>Postdoctoral Research Associate, Oak Ridge, Computing and Computational Sciences Directorate</td>
+    </tr>
     <tr>
       <td>Viviana Palacio-Betancur</td>
       <td>PD 2025-2026</td>
