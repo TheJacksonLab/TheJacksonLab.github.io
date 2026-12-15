@@ -21,7 +21,7 @@ header:
     <li data-magellan-arrival="Older"><a href="#Older">Prior to UIUC</a></li>
   </ul>
 </div>
-Last updated: 12/04/26. For the most up-to-date information please see [Google Scholar Profile](https://scholar.google.com/citations?user=xFw-Ab0AAAAJ&hl=en) or [ORCID](https://orcid.org/0000-0002-1470-1903).
+Last updated: 12/15/26. For the most up-to-date information please see [Google Scholar Profile](https://scholar.google.com/citations?user=xFw-Ab0AAAAJ&hl=en) or [ORCID](https://orcid.org/0000-0002-1470-1903).
 
 <sup>*</sup> denotes corresponding author, <sup>†</sup> denotes equal contributions.
 
@@ -29,11 +29,9 @@ Last updated: 12/04/26. For the most up-to-date information please see [Google S
 <h2 data-magellan-destination="Preprints">Submitted</h2>
 <a name="Preprints"></a>
 
-{% include publication number="6" authors="A. DeBernardo and N. E. Jackson" title="Electronically Coarse-Grained Unitary Propagation with Learned Effective Hamiltonians" doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013318/v1"%}
+{% include publication number="5" authors="A. DeBernardo and N. E. Jackson" title="Electronically Coarse-Grained Unitary Propagation with Learned Effective Hamiltonians" doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013318/v1"%}
 
-{% include publication number="5" authors="S. Jeon<sup>†</sup>, H. Zhang<sup>†</sup>, N. Ahn, A. Senlik, Y. Shim, Z. Wang, J. Baek, P. Bairagya, P.S. Fernando, J.S. Neu, D. Tran, K. Christina, A.M. Österholm, S.A. Jenekhe, I. McCulloch, J.R. Reynolds, W. You, N.E. Jackson<sup>*</sup> and Y. Diao<sup>*</sup>" title="Predictive and Interpretable Data-Driven Framework for Deciphering Chiral Emergence of Conjugated Polymers"%}
-
-{% include publication number="4" authors="H. Zhang and N. E. Jackson" title="Molecular Controls of Doping-Induced Chain Stiffness in Conjugated Polymers" doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012340/v1"%}
+{% include publication number="4" authors="S. Jeon<sup>†</sup>, H. Zhang<sup>†</sup>, N. Ahn, A. Senlik, Y. Shim, Z. Wang, J. Baek, P. Bairagya, P.S. Fernando, J.S. Neu, D. Tran, K. Christina, A.M. Österholm, S.A. Jenekhe, I. McCulloch, J.R. Reynolds, W. You, N.E. Jackson<sup>*</sup> and Y. Diao<sup>*</sup>" title="Predictive and Interpretable Data-Driven Framework for Deciphering Chiral Emergence of Conjugated Polymers"%}
 
 {% include publication number="3" authors="H. Qiu and N. E. Jackson" title="Molecular Dynamics Simulations of the Outer-Sphere Reorganization Energies of Aqueous Oligothiophenes" doi="10.26434/chemrxiv.15009955/v1"%}
 
@@ -44,6 +42,8 @@ Last updated: 12/04/26. For the most up-to-date information please see [Google S
 
 <h2 data-magellan-destination="2026">2026</h2>
 <a name="2026"></a>
+
+{% include publication number="54" authors="H. Zhang and N. E. Jackson" title="Molecular Controls of Doping-Induced Chain Stiffness in Conjugated Polymers" journal="J. Phys. Chem. Lett." doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012340/v1"%}
 
 {% include publication number="53" authors="S. Zhu and N. E. Jackson" title="Reconstructing Electronic Property Distributions from the Coarse-Grained Resolution with Conditional Flow Matching" journal="J. Chem. Theory Comput." doi="10.26434/chemrxiv.15006419/v1"%}
 
