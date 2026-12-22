@@ -43,11 +43,11 @@ Last updated: 12/15/26. For the most up-to-date information please see [Google S
 <h2 data-magellan-destination="2026">2026</h2>
 <a name="2026"></a>
 
-{% include publication number="54" authors="H. Zhang and N. E. Jackson" title="Molecular Controls of Doping-Induced Chain Stiffness in Conjugated Polymers" journal="J. Phys. Chem. Lett." doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012340/v1"%}
+{% include publication number="54" authors="H. Zhang and N. E. Jackson" title="Molecular Controls of Doping-Induced Chain Stiffness in Conjugated Polymers" journal="J. Phys. Chem. Lett." doi="10.1021/acs.jpclett.6c03812"%}
 
-{% include publication number="53" authors="S. Zhu and N. E. Jackson" title="Reconstructing Electronic Property Distributions from the Coarse-Grained Resolution with Conditional Flow Matching" journal="J. Chem. Theory Comput." doi="10.26434/chemrxiv.15006419/v1"%}
+{% include publication number="53" authors="S. Zhu and N. E. Jackson" title="Reconstructing Electronic Property Distributions from the Coarse-Grained Resolution with Conditional Flow Matching" journal="J. Chem. Theory Comput." doi="10.1021/acs.jctc.6c02205"%}
 
-{% include publication number="52" authors="H. Zhang and N. E. Jackson" title="Machine-Learned Solid-State 13C Chemical Shifts for Structure-Resolved Analysis of Polymer Simulations" journal="J. Chem. Theory Comput." doi="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15001687/v2"%}
+{% include publication number="52" authors="H. Zhang and N. E. Jackson" title="Machine-Learned Solid-State 13C Chemical Shifts for Structure-Resolved Analysis of Polymer Simulations" journal="J. Chem. Theory Comput." doi="10.1021/acs.jctc.6c01856"%}
 
 {% include publication number="51" authors="V. Raghuraman and N. E. Jackson" title="Reactive Atomistic Simulations of Doping-Driven Co-Aggregation in P3HT:F4TCNQ" journal="J. Phys. Chem. B" doi="10.1021/acs.jpcb.6c04518"%}
 
